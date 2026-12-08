@@ -1,0 +1,31 @@
+seed,method,accuracy,train_seconds
+0,"Bayes, 3 original features",0.8607,0.0011
+0,"Bayes, 8 features",0.9429,0.0008
+0,"Logistic regression, 8 features",0.9543,0.0209
+0,"Gradient boosting, 8 features",0.9680,1.0950
+0,PCA + SVM on pixels,0.9429,2.1995
+0,Small CNN,1.0000,175.0880
+1,"Bayes, 3 original features",0.8425,0.0008
+1,"Bayes, 8 features",0.9406,0.0007
+1,"Logistic regression, 8 features",0.9612,0.0230
+1,"Gradient boosting, 8 features",0.9498,0.9800
+1,PCA + SVM on pixels,0.9224,0.9625
+1,Small CNN,1.0000,118.0153
+2,"Bayes, 3 original features",0.8630,0.0008
+2,"Bayes, 8 features",0.9566,0.0006
+2,"Logistic regression, 8 features",0.9680,0.0214
+2,"Gradient boosting, 8 features",0.9703,1.0914
+2,PCA + SVM on pixels,0.9224,1.5918
+2,Small CNN,1.0000,118.1368
+3,"Bayes, 3 original features",0.8653,0.0009
+3,"Bayes, 8 features",0.9452,0.0007
+3,"Logistic regression, 8 features",0.9589,0.0615
+3,"Gradient boosting, 8 features",0.9726,1.0435
+3,PCA + SVM on pixels,0.9269,1.1044
+3,Small CNN,1.0000,110.9154
+4,"Bayes, 3 original features",0.8584,0.0008
+4,"Bayes, 8 features",0.9521,0.0007
+4,"Logistic regression, 8 features",0.9635,0.0211
+4,"Gradient boosting, 8 features",0.9612,0.9840
+4,PCA + SVM on pixels,0.9384,0.6164
+4,Small CNN,0.9977,117.2252

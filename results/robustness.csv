@@ -1,0 +1,361 @@
+seed,perturbation,severity,method,accuracy,segmentation_failures
+0,Brightness,0.4000,"Bayes, 8 features",0.8265,0.0000
+0,Brightness,0.4000,"Gradient boosting, 8 features",0.8402,0.0000
+0,Brightness,0.4000,PCA + SVM on pixels,0.3425,
+0,Brightness,0.4000,Small CNN,0.3950,
+0,Brightness,0.6000,"Bayes, 8 features",0.9338,0.0000
+0,Brightness,0.6000,"Gradient boosting, 8 features",0.9612,0.0000
+0,Brightness,0.6000,PCA + SVM on pixels,0.3425,
+0,Brightness,0.6000,Small CNN,0.9909,
+0,Brightness,0.8000,"Bayes, 8 features",0.9384,0.0000
+0,Brightness,0.8000,"Gradient boosting, 8 features",0.9703,0.0000
+0,Brightness,0.8000,PCA + SVM on pixels,0.4954,
+0,Brightness,0.8000,Small CNN,1.0000,
+0,Brightness,1.0000,"Bayes, 8 features",0.9429,0.0000
+0,Brightness,1.0000,"Gradient boosting, 8 features",0.9680,0.0000
+0,Brightness,1.0000,PCA + SVM on pixels,0.9429,
+0,Brightness,1.0000,Small CNN,1.0000,
+0,Brightness,1.2000,"Bayes, 8 features",0.9452,0.0000
+0,Brightness,1.2000,"Gradient boosting, 8 features",0.9635,0.0000
+0,Brightness,1.2000,PCA + SVM on pixels,0.7808,
+0,Brightness,1.2000,Small CNN,1.0000,
+0,Brightness,1.4000,"Bayes, 8 features",0.8174,0.0000
+0,Brightness,1.4000,"Gradient boosting, 8 features",0.8402,0.0000
+0,Brightness,1.4000,PCA + SVM on pixels,0.5913,
+0,Brightness,1.4000,Small CNN,1.0000,
+0,Colour cast,-0.3000,"Bayes, 8 features",0.4041,0.0776
+0,Colour cast,-0.3000,"Gradient boosting, 8 features",0.3973,0.0776
+0,Colour cast,-0.3000,PCA + SVM on pixels,0.8904,
+0,Colour cast,-0.3000,Small CNN,1.0000,
+0,Colour cast,-0.1500,"Bayes, 8 features",0.8516,0.0000
+0,Colour cast,-0.1500,"Gradient boosting, 8 features",0.8744,0.0000
+0,Colour cast,-0.1500,PCA + SVM on pixels,0.9292,
+0,Colour cast,-0.1500,Small CNN,1.0000,
+0,Colour cast,0.0000,"Bayes, 8 features",0.9429,0.0000
+0,Colour cast,0.0000,"Gradient boosting, 8 features",0.9680,0.0000
+0,Colour cast,0.0000,PCA + SVM on pixels,0.9429,
+0,Colour cast,0.0000,Small CNN,1.0000,
+0,Colour cast,0.1500,"Bayes, 8 features",0.9612,0.0000
+0,Colour cast,0.1500,"Gradient boosting, 8 features",0.9726,0.0000
+0,Colour cast,0.1500,PCA + SVM on pixels,0.9429,
+0,Colour cast,0.1500,Small CNN,1.0000,
+0,Colour cast,0.3000,"Bayes, 8 features",0.9498,0.0000
+0,Colour cast,0.3000,"Gradient boosting, 8 features",0.9703,0.0000
+0,Colour cast,0.3000,PCA + SVM on pixels,0.9384,
+0,Colour cast,0.3000,Small CNN,1.0000,
+0,Rotation,0.0000,"Bayes, 8 features",0.9429,0.0000
+0,Rotation,0.0000,"Gradient boosting, 8 features",0.9680,0.0000
+0,Rotation,0.0000,PCA + SVM on pixels,0.9429,
+0,Rotation,0.0000,Small CNN,1.0000,
+0,Rotation,15.0000,"Bayes, 8 features",0.8196,0.0000
+0,Rotation,15.0000,"Gradient boosting, 8 features",0.8904,0.0000
+0,Rotation,15.0000,PCA + SVM on pixels,0.8607,
+0,Rotation,15.0000,Small CNN,1.0000,
+0,Rotation,30.0000,"Bayes, 8 features",0.7009,0.0000
+0,Rotation,30.0000,"Gradient boosting, 8 features",0.7626,0.0000
+0,Rotation,30.0000,PCA + SVM on pixels,0.6210,
+0,Rotation,30.0000,Small CNN,0.9772,
+0,Rotation,45.0000,"Bayes, 8 features",0.7352,0.0000
+0,Rotation,45.0000,"Gradient boosting, 8 features",0.7237,0.0000
+0,Rotation,45.0000,PCA + SVM on pixels,0.4749,
+0,Rotation,45.0000,Small CNN,0.8288,
+0,Rotation,90.0000,"Bayes, 8 features",0.9178,0.0000
+0,Rotation,90.0000,"Gradient boosting, 8 features",0.9384,0.0000
+0,Rotation,90.0000,PCA + SVM on pixels,0.4087,
+0,Rotation,90.0000,Small CNN,0.5685,
+0,Zoom out,1.0000,"Bayes, 8 features",0.9429,0.0000
+0,Zoom out,1.0000,"Gradient boosting, 8 features",0.9680,0.0000
+0,Zoom out,1.0000,PCA + SVM on pixels,0.9429,
+0,Zoom out,1.0000,Small CNN,1.0000,
+0,Zoom out,0.8500,"Bayes, 8 features",0.9247,0.0000
+0,Zoom out,0.8500,"Gradient boosting, 8 features",0.9543,0.0000
+0,Zoom out,0.8500,PCA + SVM on pixels,0.8379,
+0,Zoom out,0.8500,Small CNN,1.0000,
+0,Zoom out,0.7000,"Bayes, 8 features",0.8311,0.0000
+0,Zoom out,0.7000,"Gradient boosting, 8 features",0.8562,0.0000
+0,Zoom out,0.7000,PCA + SVM on pixels,0.4840,
+0,Zoom out,0.7000,Small CNN,0.9977,
+0,Zoom out,0.5500,"Bayes, 8 features",0.5023,0.0000
+0,Zoom out,0.5500,"Gradient boosting, 8 features",0.5616,0.0000
+0,Zoom out,0.5500,PCA + SVM on pixels,0.3995,
+0,Zoom out,0.5500,Small CNN,0.9018,
+0,Gaussian noise,0.0000,"Bayes, 8 features",0.9429,0.0000
+0,Gaussian noise,0.0000,"Gradient boosting, 8 features",0.9680,0.0000
+0,Gaussian noise,0.0000,PCA + SVM on pixels,0.9429,
+0,Gaussian noise,0.0000,Small CNN,1.0000,
+0,Gaussian noise,10.0000,"Bayes, 8 features",0.5342,0.0023
+0,Gaussian noise,10.0000,"Gradient boosting, 8 features",0.5320,0.0023
+0,Gaussian noise,10.0000,PCA + SVM on pixels,0.9429,
+0,Gaussian noise,10.0000,Small CNN,1.0000,
+0,Gaussian noise,20.0000,"Bayes, 8 features",0.0297,0.9247
+0,Gaussian noise,20.0000,"Gradient boosting, 8 features",0.0320,0.9247
+0,Gaussian noise,20.0000,PCA + SVM on pixels,0.9429,
+0,Gaussian noise,20.0000,Small CNN,1.0000,
+0,Gaussian noise,35.0000,"Bayes, 8 features",0.0000,1.0000
+0,Gaussian noise,35.0000,"Gradient boosting, 8 features",0.0000,1.0000
+0,Gaussian noise,35.0000,PCA + SVM on pixels,0.9475,
+0,Gaussian noise,35.0000,Small CNN,1.0000,
+0,Blur,0.0000,"Bayes, 8 features",0.9429,0.0000
+0,Blur,0.0000,"Gradient boosting, 8 features",0.9680,0.0000
+0,Blur,0.0000,PCA + SVM on pixels,0.9429,
+0,Blur,0.0000,Small CNN,1.0000,
+0,Blur,1.0000,"Bayes, 8 features",0.8265,0.0000
+0,Blur,1.0000,"Gradient boosting, 8 features",0.9406,0.0000
+0,Blur,1.0000,PCA + SVM on pixels,0.9429,
+0,Blur,1.0000,Small CNN,1.0000,
+0,Blur,2.0000,"Bayes, 8 features",0.7671,0.0000
+0,Blur,2.0000,"Gradient boosting, 8 features",0.9269,0.0000
+0,Blur,2.0000,PCA + SVM on pixels,0.9429,
+0,Blur,2.0000,Small CNN,1.0000,
+0,Blur,4.0000,"Bayes, 8 features",0.7489,0.0000
+0,Blur,4.0000,"Gradient boosting, 8 features",0.8790,0.0000
+0,Blur,4.0000,PCA + SVM on pixels,0.9429,
+0,Blur,4.0000,Small CNN,0.9977,
+0,Mirror,0.0000,"Bayes, 8 features",0.9429,0.0000
+0,Mirror,0.0000,"Gradient boosting, 8 features",0.9680,0.0000
+0,Mirror,0.0000,PCA + SVM on pixels,0.9429,
+0,Mirror,0.0000,Small CNN,1.0000,
+0,Mirror,1.0000,"Bayes, 8 features",0.9429,0.0000
+0,Mirror,1.0000,"Gradient boosting, 8 features",0.9680,0.0000
+0,Mirror,1.0000,PCA + SVM on pixels,0.4292,
+0,Mirror,1.0000,Small CNN,0.7877,
+1,Brightness,0.4000,"Bayes, 8 features",0.8242,0.0000
+1,Brightness,0.4000,"Gradient boosting, 8 features",0.8356,0.0000
+1,Brightness,0.4000,PCA + SVM on pixels,0.3425,
+1,Brightness,0.4000,Small CNN,0.6598,
+1,Brightness,0.6000,"Bayes, 8 features",0.9384,0.0000
+1,Brightness,0.6000,"Gradient boosting, 8 features",0.9361,0.0000
+1,Brightness,0.6000,PCA + SVM on pixels,0.3425,
+1,Brightness,0.6000,Small CNN,1.0000,
+1,Brightness,0.8000,"Bayes, 8 features",0.9452,0.0000
+1,Brightness,0.8000,"Gradient boosting, 8 features",0.9521,0.0000
+1,Brightness,0.8000,PCA + SVM on pixels,0.4452,
+1,Brightness,0.8000,Small CNN,1.0000,
+1,Brightness,1.0000,"Bayes, 8 features",0.9406,0.0000
+1,Brightness,1.0000,"Gradient boosting, 8 features",0.9498,0.0000
+1,Brightness,1.0000,PCA + SVM on pixels,0.9224,
+1,Brightness,1.0000,Small CNN,1.0000,
+1,Brightness,1.2000,"Bayes, 8 features",0.9338,0.0000
+1,Brightness,1.2000,"Gradient boosting, 8 features",0.9361,0.0000
+1,Brightness,1.2000,PCA + SVM on pixels,0.7922,
+1,Brightness,1.2000,Small CNN,1.0000,
+1,Brightness,1.4000,"Bayes, 8 features",0.8059,0.0000
+1,Brightness,1.4000,"Gradient boosting, 8 features",0.8219,0.0000
+1,Brightness,1.4000,PCA + SVM on pixels,0.5594,
+1,Brightness,1.4000,Small CNN,1.0000,
+1,Colour cast,-0.3000,"Bayes, 8 features",0.3790,0.0731
+1,Colour cast,-0.3000,"Gradient boosting, 8 features",0.3493,0.0731
+1,Colour cast,-0.3000,PCA + SVM on pixels,0.8836,
+1,Colour cast,-0.3000,Small CNN,1.0000,
+1,Colour cast,-0.1500,"Bayes, 8 features",0.8516,0.0000
+1,Colour cast,-0.1500,"Gradient boosting, 8 features",0.8858,0.0000
+1,Colour cast,-0.1500,PCA + SVM on pixels,0.9178,
+1,Colour cast,-0.1500,Small CNN,1.0000,
+1,Colour cast,0.0000,"Bayes, 8 features",0.9406,0.0000
+1,Colour cast,0.0000,"Gradient boosting, 8 features",0.9498,0.0000
+1,Colour cast,0.0000,PCA + SVM on pixels,0.9224,
+1,Colour cast,0.0000,Small CNN,1.0000,
+1,Colour cast,0.1500,"Bayes, 8 features",0.9566,0.0000
+1,Colour cast,0.1500,"Gradient boosting, 8 features",0.9635,0.0000
+1,Colour cast,0.1500,PCA + SVM on pixels,0.9269,
+1,Colour cast,0.1500,Small CNN,1.0000,
+1,Colour cast,0.3000,"Bayes, 8 features",0.9475,0.0000
+1,Colour cast,0.3000,"Gradient boosting, 8 features",0.9726,0.0000
+1,Colour cast,0.3000,PCA + SVM on pixels,0.9224,
+1,Colour cast,0.3000,Small CNN,1.0000,
+1,Rotation,0.0000,"Bayes, 8 features",0.9406,0.0000
+1,Rotation,0.0000,"Gradient boosting, 8 features",0.9498,0.0000
+1,Rotation,0.0000,PCA + SVM on pixels,0.9224,
+1,Rotation,0.0000,Small CNN,1.0000,
+1,Rotation,15.0000,"Bayes, 8 features",0.8356,0.0000
+1,Rotation,15.0000,"Gradient boosting, 8 features",0.9087,0.0000
+1,Rotation,15.0000,PCA + SVM on pixels,0.8539,
+1,Rotation,15.0000,Small CNN,1.0000,
+1,Rotation,30.0000,"Bayes, 8 features",0.7192,0.0000
+1,Rotation,30.0000,"Gradient boosting, 8 features",0.7922,0.0000
+1,Rotation,30.0000,PCA + SVM on pixels,0.6393,
+1,Rotation,30.0000,Small CNN,0.9863,
+1,Rotation,45.0000,"Bayes, 8 features",0.7100,0.0000
+1,Rotation,45.0000,"Gradient boosting, 8 features",0.7306,0.0000
+1,Rotation,45.0000,PCA + SVM on pixels,0.4658,
+1,Rotation,45.0000,Small CNN,0.8813,
+1,Rotation,90.0000,"Bayes, 8 features",0.9406,0.0000
+1,Rotation,90.0000,"Gradient boosting, 8 features",0.9269,0.0000
+1,Rotation,90.0000,PCA + SVM on pixels,0.3881,
+1,Rotation,90.0000,Small CNN,0.5594,
+1,Zoom out,1.0000,"Bayes, 8 features",0.9406,0.0000
+1,Zoom out,1.0000,"Gradient boosting, 8 features",0.9498,0.0000
+1,Zoom out,1.0000,PCA + SVM on pixels,0.9224,
+1,Zoom out,1.0000,Small CNN,1.0000,
+1,Zoom out,0.8500,"Bayes, 8 features",0.9064,0.0000
+1,Zoom out,0.8500,"Gradient boosting, 8 features",0.9452,0.0000
+1,Zoom out,0.8500,PCA + SVM on pixels,0.8174,
+1,Zoom out,0.8500,Small CNN,1.0000,
+1,Zoom out,0.7000,"Bayes, 8 features",0.8151,0.0000
+1,Zoom out,0.7000,"Gradient boosting, 8 features",0.8242,0.0000
+1,Zoom out,0.7000,PCA + SVM on pixels,0.4863,
+1,Zoom out,0.7000,Small CNN,0.9977,
+1,Zoom out,0.5500,"Bayes, 8 features",0.4817,0.0000
+1,Zoom out,0.5500,"Gradient boosting, 8 features",0.5388,0.0000
+1,Zoom out,0.5500,PCA + SVM on pixels,0.3881,
+1,Zoom out,0.5500,Small CNN,0.9178,
+1,Gaussian noise,0.0000,"Bayes, 8 features",0.9406,0.0000
+1,Gaussian noise,0.0000,"Gradient boosting, 8 features",0.9498,0.0000
+1,Gaussian noise,0.0000,PCA + SVM on pixels,0.9224,
+1,Gaussian noise,0.0000,Small CNN,1.0000,
+1,Gaussian noise,10.0000,"Bayes, 8 features",0.5388,0.0068
+1,Gaussian noise,10.0000,"Gradient boosting, 8 features",0.5594,0.0068
+1,Gaussian noise,10.0000,PCA + SVM on pixels,0.9269,
+1,Gaussian noise,10.0000,Small CNN,1.0000,
+1,Gaussian noise,20.0000,"Bayes, 8 features",0.0365,0.9018
+1,Gaussian noise,20.0000,"Gradient boosting, 8 features",0.0479,0.9018
+1,Gaussian noise,20.0000,PCA + SVM on pixels,0.9247,
+1,Gaussian noise,20.0000,Small CNN,1.0000,
+1,Gaussian noise,35.0000,"Bayes, 8 features",0.0000,1.0000
+1,Gaussian noise,35.0000,"Gradient boosting, 8 features",0.0000,1.0000
+1,Gaussian noise,35.0000,PCA + SVM on pixels,0.9201,
+1,Gaussian noise,35.0000,Small CNN,1.0000,
+1,Blur,0.0000,"Bayes, 8 features",0.9406,0.0000
+1,Blur,0.0000,"Gradient boosting, 8 features",0.9498,0.0000
+1,Blur,0.0000,PCA + SVM on pixels,0.9224,
+1,Blur,0.0000,Small CNN,1.0000,
+1,Blur,1.0000,"Bayes, 8 features",0.7968,0.0000
+1,Blur,1.0000,"Gradient boosting, 8 features",0.9521,0.0000
+1,Blur,1.0000,PCA + SVM on pixels,0.9224,
+1,Blur,1.0000,Small CNN,1.0000,
+1,Blur,2.0000,"Bayes, 8 features",0.7511,0.0000
+1,Blur,2.0000,"Gradient boosting, 8 features",0.9384,0.0000
+1,Blur,2.0000,PCA + SVM on pixels,0.9224,
+1,Blur,2.0000,Small CNN,1.0000,
+1,Blur,4.0000,"Bayes, 8 features",0.7420,0.0000
+1,Blur,4.0000,"Gradient boosting, 8 features",0.8653,0.0000
+1,Blur,4.0000,PCA + SVM on pixels,0.9178,
+1,Blur,4.0000,Small CNN,0.9886,
+1,Mirror,0.0000,"Bayes, 8 features",0.9406,0.0000
+1,Mirror,0.0000,"Gradient boosting, 8 features",0.9498,0.0000
+1,Mirror,0.0000,PCA + SVM on pixels,0.9224,
+1,Mirror,0.0000,Small CNN,1.0000,
+1,Mirror,1.0000,"Bayes, 8 features",0.9406,0.0000
+1,Mirror,1.0000,"Gradient boosting, 8 features",0.9498,0.0000
+1,Mirror,1.0000,PCA + SVM on pixels,0.4087,
+1,Mirror,1.0000,Small CNN,0.7991,
+2,Brightness,0.4000,"Bayes, 8 features",0.8219,0.0000
+2,Brightness,0.4000,"Gradient boosting, 8 features",0.8516,0.0000
+2,Brightness,0.4000,PCA + SVM on pixels,0.3425,
+2,Brightness,0.4000,Small CNN,0.6164,
+2,Brightness,0.6000,"Bayes, 8 features",0.9475,0.0000
+2,Brightness,0.6000,"Gradient boosting, 8 features",0.9566,0.0000
+2,Brightness,0.6000,PCA + SVM on pixels,0.3447,
+2,Brightness,0.6000,Small CNN,0.9932,
+2,Brightness,0.8000,"Bayes, 8 features",0.9589,0.0000
+2,Brightness,0.8000,"Gradient boosting, 8 features",0.9703,0.0000
+2,Brightness,0.8000,PCA + SVM on pixels,0.5000,
+2,Brightness,0.8000,Small CNN,1.0000,
+2,Brightness,1.0000,"Bayes, 8 features",0.9566,0.0000
+2,Brightness,1.0000,"Gradient boosting, 8 features",0.9703,0.0000
+2,Brightness,1.0000,PCA + SVM on pixels,0.9224,
+2,Brightness,1.0000,Small CNN,1.0000,
+2,Brightness,1.2000,"Bayes, 8 features",0.9475,0.0000
+2,Brightness,1.2000,"Gradient boosting, 8 features",0.9566,0.0000
+2,Brightness,1.2000,PCA + SVM on pixels,0.7854,
+2,Brightness,1.2000,Small CNN,1.0000,
+2,Brightness,1.4000,"Bayes, 8 features",0.8242,0.0000
+2,Brightness,1.4000,"Gradient boosting, 8 features",0.8447,0.0000
+2,Brightness,1.4000,PCA + SVM on pixels,0.5548,
+2,Brightness,1.4000,Small CNN,1.0000,
+2,Colour cast,-0.3000,"Bayes, 8 features",0.4155,0.0959
+2,Colour cast,-0.3000,"Gradient boosting, 8 features",0.3836,0.0959
+2,Colour cast,-0.3000,PCA + SVM on pixels,0.9064,
+2,Colour cast,-0.3000,Small CNN,1.0000,
+2,Colour cast,-0.1500,"Bayes, 8 features",0.8653,0.0000
+2,Colour cast,-0.1500,"Gradient boosting, 8 features",0.8973,0.0000
+2,Colour cast,-0.1500,PCA + SVM on pixels,0.9178,
+2,Colour cast,-0.1500,Small CNN,1.0000,
+2,Colour cast,0.0000,"Bayes, 8 features",0.9566,0.0000
+2,Colour cast,0.0000,"Gradient boosting, 8 features",0.9703,0.0000
+2,Colour cast,0.0000,PCA + SVM on pixels,0.9224,
+2,Colour cast,0.0000,Small CNN,1.0000,
+2,Colour cast,0.1500,"Bayes, 8 features",0.9475,0.0000
+2,Colour cast,0.1500,"Gradient boosting, 8 features",0.9726,0.0000
+2,Colour cast,0.1500,PCA + SVM on pixels,0.9269,
+2,Colour cast,0.1500,Small CNN,1.0000,
+2,Colour cast,0.3000,"Bayes, 8 features",0.9498,0.0000
+2,Colour cast,0.3000,"Gradient boosting, 8 features",0.9658,0.0000
+2,Colour cast,0.3000,PCA + SVM on pixels,0.9064,
+2,Colour cast,0.3000,Small CNN,1.0000,
+2,Rotation,0.0000,"Bayes, 8 features",0.9566,0.0000
+2,Rotation,0.0000,"Gradient boosting, 8 features",0.9703,0.0000
+2,Rotation,0.0000,PCA + SVM on pixels,0.9224,
+2,Rotation,0.0000,Small CNN,1.0000,
+2,Rotation,15.0000,"Bayes, 8 features",0.8219,0.0000
+2,Rotation,15.0000,"Gradient boosting, 8 features",0.9361,0.0000
+2,Rotation,15.0000,PCA + SVM on pixels,0.8333,
+2,Rotation,15.0000,Small CNN,1.0000,
+2,Rotation,30.0000,"Bayes, 8 features",0.7306,0.0000
+2,Rotation,30.0000,"Gradient boosting, 8 features",0.7991,0.0000
+2,Rotation,30.0000,PCA + SVM on pixels,0.6758,
+2,Rotation,30.0000,Small CNN,0.9886,
+2,Rotation,45.0000,"Bayes, 8 features",0.7397,0.0000
+2,Rotation,45.0000,"Gradient boosting, 8 features",0.7306,0.0000
+2,Rotation,45.0000,PCA + SVM on pixels,0.5160,
+2,Rotation,45.0000,Small CNN,0.8858,
+2,Rotation,90.0000,"Bayes, 8 features",0.9087,0.0000
+2,Rotation,90.0000,"Gradient boosting, 8 features",0.9292,0.0000
+2,Rotation,90.0000,PCA + SVM on pixels,0.3767,
+2,Rotation,90.0000,Small CNN,0.5274,
+2,Zoom out,1.0000,"Bayes, 8 features",0.9566,0.0000
+2,Zoom out,1.0000,"Gradient boosting, 8 features",0.9703,0.0000
+2,Zoom out,1.0000,PCA + SVM on pixels,0.9224,
+2,Zoom out,1.0000,Small CNN,1.0000,
+2,Zoom out,0.8500,"Bayes, 8 features",0.8973,0.0000
+2,Zoom out,0.8500,"Gradient boosting, 8 features",0.9315,0.0000
+2,Zoom out,0.8500,PCA + SVM on pixels,0.8288,
+2,Zoom out,0.8500,Small CNN,1.0000,
+2,Zoom out,0.7000,"Bayes, 8 features",0.8082,0.0000
+2,Zoom out,0.7000,"Gradient boosting, 8 features",0.8516,0.0000
+2,Zoom out,0.7000,PCA + SVM on pixels,0.4932,
+2,Zoom out,0.7000,Small CNN,1.0000,
+2,Zoom out,0.5500,"Bayes, 8 features",0.5297,0.0000
+2,Zoom out,0.5500,"Gradient boosting, 8 features",0.5662,0.0000
+2,Zoom out,0.5500,PCA + SVM on pixels,0.4247,
+2,Zoom out,0.5500,Small CNN,0.9452,
+2,Gaussian noise,0.0000,"Bayes, 8 features",0.9566,0.0000
+2,Gaussian noise,0.0000,"Gradient boosting, 8 features",0.9703,0.0000
+2,Gaussian noise,0.0000,PCA + SVM on pixels,0.9224,
+2,Gaussian noise,0.0000,Small CNN,1.0000,
+2,Gaussian noise,10.0000,"Bayes, 8 features",0.5160,0.0000
+2,Gaussian noise,10.0000,"Gradient boosting, 8 features",0.5205,0.0000
+2,Gaussian noise,10.0000,PCA + SVM on pixels,0.9247,
+2,Gaussian noise,10.0000,Small CNN,1.0000,
+2,Gaussian noise,20.0000,"Bayes, 8 features",0.0274,0.9292
+2,Gaussian noise,20.0000,"Gradient boosting, 8 features",0.0388,0.9292
+2,Gaussian noise,20.0000,PCA + SVM on pixels,0.9247,
+2,Gaussian noise,20.0000,Small CNN,1.0000,
+2,Gaussian noise,35.0000,"Bayes, 8 features",0.0000,1.0000
+2,Gaussian noise,35.0000,"Gradient boosting, 8 features",0.0000,1.0000
+2,Gaussian noise,35.0000,PCA + SVM on pixels,0.9338,
+2,Gaussian noise,35.0000,Small CNN,1.0000,
+2,Blur,0.0000,"Bayes, 8 features",0.9566,0.0000
+2,Blur,0.0000,"Gradient boosting, 8 features",0.9703,0.0000
+2,Blur,0.0000,PCA + SVM on pixels,0.9224,
+2,Blur,0.0000,Small CNN,1.0000,
+2,Blur,1.0000,"Bayes, 8 features",0.8265,0.0000
+2,Blur,1.0000,"Gradient boosting, 8 features",0.9406,0.0000
+2,Blur,1.0000,PCA + SVM on pixels,0.9247,
+2,Blur,1.0000,Small CNN,1.0000,
+2,Blur,2.0000,"Bayes, 8 features",0.7557,0.0000
+2,Blur,2.0000,"Gradient boosting, 8 features",0.9406,0.0000
+2,Blur,2.0000,PCA + SVM on pixels,0.9292,
+2,Blur,2.0000,Small CNN,1.0000,
+2,Blur,4.0000,"Bayes, 8 features",0.7626,0.0000
+2,Blur,4.0000,"Gradient boosting, 8 features",0.8995,0.0000
+2,Blur,4.0000,PCA + SVM on pixels,0.9224,
+2,Blur,4.0000,Small CNN,0.9954,
+2,Mirror,0.0000,"Bayes, 8 features",0.9566,0.0000
+2,Mirror,0.0000,"Gradient boosting, 8 features",0.9703,0.0000
+2,Mirror,0.0000,PCA + SVM on pixels,0.9224,
+2,Mirror,0.0000,Small CNN,1.0000,
+2,Mirror,1.0000,"Bayes, 8 features",0.9566,0.0000
+2,Mirror,1.0000,"Gradient boosting, 8 features",0.9703,0.0000
+2,Mirror,1.0000,PCA + SVM on pixels,0.3836,
+2,Mirror,1.0000,Small CNN,0.7763,

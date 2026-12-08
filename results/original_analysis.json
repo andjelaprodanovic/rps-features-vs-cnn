@@ -1,0 +1,100 @@
+{
+  "three_class_accuracy": 0.860730593607306,
+  "confusion_matrix": [
+    [
+      124,
+      21,
+      0
+    ],
+    [
+      24,
+      110,
+      9
+    ],
+    [
+      0,
+      7,
+      143
+    ]
+  ],
+  "best_pair": {
+    "class_1": "rock",
+    "class_2": "scissors",
+    "feature_1": "defect_depth",
+    "feature_2": "inscribed",
+    "D2": 27.896092857120852
+  },
+  "two_class_accuracy": 0.9898305084745763,
+  "top_pairs_all_features": [
+    {
+      "class_1": "rock",
+      "class_2": "scissors",
+      "feature_1": "defect_depth",
+      "feature_2": "axis_ratio",
+      "D2": 39.78555951966288
+    },
+    {
+      "class_1": "rock",
+      "class_2": "scissors",
+      "feature_1": "extent",
+      "feature_2": "perim_ratio",
+      "D2": 39.2032547407194
+    },
+    {
+      "class_1": "rock",
+      "class_2": "scissors",
+      "feature_1": "solidity",
+      "feature_2": "perim_ratio",
+      "D2": 38.813305457324525
+    },
+    {
+      "class_1": "rock",
+      "class_2": "scissors",
+      "feature_1": "axis_ratio",
+      "feature_2": "perim_ratio",
+      "D2": 34.71274735719075
+    },
+    {
+      "class_1": "rock",
+      "class_2": "scissors",
+      "feature_1": "defect_depth",
+      "feature_2": "perim_ratio",
+      "D2": 32.998708889167176
+    },
+    {
+      "class_1": "rock",
+      "class_2": "scissors",
+      "feature_1": "eccentricity",
+      "feature_2": "perim_ratio",
+      "D2": 32.96221246908636
+    },
+    {
+      "class_1": "rock",
+      "class_2": "scissors",
+      "feature_1": "defect_depth",
+      "feature_2": "eccentricity",
+      "D2": 32.18033749826244
+    },
+    {
+      "class_1": "rock",
+      "class_2": "scissors",
+      "feature_1": "inscribed",
+      "feature_2": "perim_ratio",
+      "D2": 31.717960725961316
+    },
+    {
+      "class_1": "rock",
+      "class_2": "scissors",
+      "feature_1": "n_defects",
+      "feature_2": "perim_ratio",
+      "D2": 31.643261359536236
+    },
+    {
+      "class_1": "rock",
+      "class_2": "scissors",
+      "feature_1": "defect_depth",
+      "feature_2": "inscribed",
+      "D2": 27.896092857120852
+    }
+  ]
+}

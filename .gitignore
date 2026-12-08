@@ -1,0 +1,22 @@
+# image dataset (downloaded separately, see README)
+data/
+
+# trained CNN weights (re-created by scripts/2_benchmark.py)
+results/models/
+results/*.npy
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store

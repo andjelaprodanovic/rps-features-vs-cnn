@@ -1,0 +1,211 @@
+seed,per_class,method,accuracy
+0,5,"Bayes, 3 original features",0.7877
+0,5,"Bayes, 8 features",0.8379
+0,5,"Logistic regression, 8 features",0.8333
+0,5,"Gradient boosting, 8 features",0.3311
+0,5,PCA + SVM on pixels,0.4772
+0,5,Small CNN,0.8470
+0,10,"Bayes, 3 original features",0.7009
+0,10,"Bayes, 8 features",0.7352
+0,10,"Logistic regression, 8 features",0.8950
+0,10,"Gradient boosting, 8 features",0.3311
+0,10,PCA + SVM on pixels,0.5913
+0,10,Small CNN,0.9521
+0,20,"Bayes, 3 original features",0.8379
+0,20,"Bayes, 8 features",0.8950
+0,20,"Logistic regression, 8 features",0.8950
+0,20,"Gradient boosting, 8 features",0.8219
+0,20,PCA + SVM on pixels,0.6826
+0,20,Small CNN,0.9954
+0,50,"Bayes, 3 original features",0.8425
+0,50,"Bayes, 8 features",0.9110
+0,50,"Logistic regression, 8 features",0.9338
+0,50,"Gradient boosting, 8 features",0.9155
+0,50,PCA + SVM on pixels,0.7374
+0,50,Small CNN,0.9977
+0,100,"Bayes, 3 original features",0.8539
+0,100,"Bayes, 8 features",0.9498
+0,100,"Logistic regression, 8 features",0.9361
+0,100,"Gradient boosting, 8 features",0.9543
+0,100,PCA + SVM on pixels,0.7991
+0,100,Small CNN,1.0000
+0,200,"Bayes, 3 original features",0.8562
+0,200,"Bayes, 8 features",0.9429
+0,200,"Logistic regression, 8 features",0.9406
+0,200,"Gradient boosting, 8 features",0.9338
+0,200,PCA + SVM on pixels,0.8721
+0,200,Small CNN,1.0000
+0,583,"Bayes, 3 original features",0.8607
+0,583,"Bayes, 8 features",0.9429
+0,583,"Logistic regression, 8 features",0.9543
+0,583,"Gradient boosting, 8 features",0.9680
+0,583,PCA + SVM on pixels,0.9429
+0,583,Small CNN,1.0000
+1,5,"Bayes, 3 original features",0.7922
+1,5,"Bayes, 8 features",0.7009
+1,5,"Logistic regression, 8 features",0.7854
+1,5,"Gradient boosting, 8 features",0.3311
+1,5,PCA + SVM on pixels,0.4498
+1,5,Small CNN,0.9452
+1,10,"Bayes, 3 original features",0.8196
+1,10,"Bayes, 8 features",0.7237
+1,10,"Logistic regression, 8 features",0.8562
+1,10,"Gradient boosting, 8 features",0.3311
+1,10,PCA + SVM on pixels,0.5228
+1,10,Small CNN,0.9863
+1,20,"Bayes, 3 original features",0.8333
+1,20,"Bayes, 8 features",0.8790
+1,20,"Logistic regression, 8 features",0.9110
+1,20,"Gradient boosting, 8 features",0.7740
+1,20,PCA + SVM on pixels,0.6324
+1,20,Small CNN,0.9817
+1,50,"Bayes, 3 original features",0.8265
+1,50,"Bayes, 8 features",0.9247
+1,50,"Logistic regression, 8 features",0.9269
+1,50,"Gradient boosting, 8 features",0.9064
+1,50,PCA + SVM on pixels,0.7740
+1,50,Small CNN,0.9954
+1,100,"Bayes, 3 original features",0.8288
+1,100,"Bayes, 8 features",0.9521
+1,100,"Logistic regression, 8 features",0.9429
+1,100,"Gradient boosting, 8 features",0.9041
+1,100,PCA + SVM on pixels,0.8037
+1,100,Small CNN,0.9977
+1,200,"Bayes, 3 original features",0.8402
+1,200,"Bayes, 8 features",0.9475
+1,200,"Logistic regression, 8 features",0.9543
+1,200,"Gradient boosting, 8 features",0.9498
+1,200,PCA + SVM on pixels,0.8356
+1,200,Small CNN,1.0000
+1,583,"Bayes, 3 original features",0.8425
+1,583,"Bayes, 8 features",0.9406
+1,583,"Logistic regression, 8 features",0.9612
+1,583,"Gradient boosting, 8 features",0.9498
+1,583,PCA + SVM on pixels,0.9269
+1,583,Small CNN,1.0000
+2,5,"Bayes, 3 original features",0.8447
+2,5,"Bayes, 8 features",0.5411
+2,5,"Logistic regression, 8 features",0.7671
+2,5,"Gradient boosting, 8 features",0.3311
+2,5,PCA + SVM on pixels,0.4224
+2,5,Small CNN,0.9498
+2,10,"Bayes, 3 original features",0.8562
+2,10,"Bayes, 8 features",0.8767
+2,10,"Logistic regression, 8 features",0.8813
+2,10,"Gradient boosting, 8 features",0.3311
+2,10,PCA + SVM on pixels,0.5799
+2,10,Small CNN,0.9840
+2,20,"Bayes, 3 original features",0.8767
+2,20,"Bayes, 8 features",0.9064
+2,20,"Logistic regression, 8 features",0.8676
+2,20,"Gradient boosting, 8 features",0.8333
+2,20,PCA + SVM on pixels,0.6416
+2,20,Small CNN,0.9749
+2,50,"Bayes, 3 original features",0.8653
+2,50,"Bayes, 8 features",0.9338
+2,50,"Logistic regression, 8 features",0.9315
+2,50,"Gradient boosting, 8 features",0.9018
+2,50,PCA + SVM on pixels,0.7534
+2,50,Small CNN,0.9932
+2,100,"Bayes, 3 original features",0.8790
+2,100,"Bayes, 8 features",0.9543
+2,100,"Logistic regression, 8 features",0.9361
+2,100,"Gradient boosting, 8 features",0.9406
+2,100,PCA + SVM on pixels,0.8151
+2,100,Small CNN,0.9932
+2,200,"Bayes, 3 original features",0.8676
+2,200,"Bayes, 8 features",0.9498
+2,200,"Logistic regression, 8 features",0.9521
+2,200,"Gradient boosting, 8 features",0.9521
+2,200,PCA + SVM on pixels,0.8584
+2,200,Small CNN,1.0000
+2,583,"Bayes, 3 original features",0.8630
+2,583,"Bayes, 8 features",0.9566
+2,583,"Logistic regression, 8 features",0.9680
+2,583,"Gradient boosting, 8 features",0.9703
+2,583,PCA + SVM on pixels,0.9247
+2,583,Small CNN,1.0000
+3,5,"Bayes, 3 original features",0.5639
+3,5,"Bayes, 8 features",0.7991
+3,5,"Logistic regression, 8 features",0.7808
+3,5,"Gradient boosting, 8 features",0.3311
+3,5,PCA + SVM on pixels,0.4201
+3,5,Small CNN,0.8904
+3,10,"Bayes, 3 original features",0.8539
+3,10,"Bayes, 8 features",0.8037
+3,10,"Logistic regression, 8 features",0.8744
+3,10,"Gradient boosting, 8 features",0.3311
+3,10,PCA + SVM on pixels,0.5753
+3,10,Small CNN,0.9886
+3,20,"Bayes, 3 original features",0.8311
+3,20,"Bayes, 8 features",0.8836
+3,20,"Logistic regression, 8 features",0.8676
+3,20,"Gradient boosting, 8 features",0.8379
+3,20,PCA + SVM on pixels,0.5068
+3,20,Small CNN,0.9886
+3,50,"Bayes, 3 original features",0.8699
+3,50,"Bayes, 8 features",0.9406
+3,50,"Logistic regression, 8 features",0.9292
+3,50,"Gradient boosting, 8 features",0.8767
+3,50,PCA + SVM on pixels,0.7557
+3,50,Small CNN,1.0000
+3,100,"Bayes, 3 original features",0.8790
+3,100,"Bayes, 8 features",0.9361
+3,100,"Logistic regression, 8 features",0.9406
+3,100,"Gradient boosting, 8 features",0.9361
+3,100,PCA + SVM on pixels,0.8196
+3,100,Small CNN,0.9977
+3,200,"Bayes, 3 original features",0.8699
+3,200,"Bayes, 8 features",0.9384
+3,200,"Logistic regression, 8 features",0.9521
+3,200,"Gradient boosting, 8 features",0.9384
+3,200,PCA + SVM on pixels,0.8790
+3,200,Small CNN,1.0000
+3,583,"Bayes, 3 original features",0.8653
+3,583,"Bayes, 8 features",0.9452
+3,583,"Logistic regression, 8 features",0.9589
+3,583,"Gradient boosting, 8 features",0.9726
+3,583,PCA + SVM on pixels,0.9269
+3,583,Small CNN,1.0000
+4,5,"Bayes, 3 original features",0.8447
+4,5,"Bayes, 8 features",0.7215
+4,5,"Logistic regression, 8 features",0.8516
+4,5,"Gradient boosting, 8 features",0.3311
+4,5,PCA + SVM on pixels,0.4247
+4,5,Small CNN,0.9338
+4,10,"Bayes, 3 original features",0.7854
+4,10,"Bayes, 8 features",0.8105
+4,10,"Logistic regression, 8 features",0.8973
+4,10,"Gradient boosting, 8 features",0.3311
+4,10,PCA + SVM on pixels,0.5160
+4,10,Small CNN,0.9452
+4,20,"Bayes, 3 original features",0.8402
+4,20,"Bayes, 8 features",0.8790
+4,20,"Logistic regression, 8 features",0.8767
+4,20,"Gradient boosting, 8 features",0.7785
+4,20,PCA + SVM on pixels,0.6210
+4,20,Small CNN,0.9954
+4,50,"Bayes, 3 original features",0.8790
+4,50,"Bayes, 8 features",0.9361
+4,50,"Logistic regression, 8 features",0.9178
+4,50,"Gradient boosting, 8 features",0.9132
+4,50,PCA + SVM on pixels,0.7283
+4,50,Small CNN,0.9863
+4,100,"Bayes, 3 original features",0.8813
+4,100,"Bayes, 8 features",0.9247
+4,100,"Logistic regression, 8 features",0.9338
+4,100,"Gradient boosting, 8 features",0.9247
+4,100,PCA + SVM on pixels,0.8128
+4,100,Small CNN,0.9932
+4,200,"Bayes, 3 original features",0.8447
+4,200,"Bayes, 8 features",0.9429
+4,200,"Logistic regression, 8 features",0.9543
+4,200,"Gradient boosting, 8 features",0.9612
+4,200,PCA + SVM on pixels,0.8767
+4,200,Small CNN,0.9977
+4,583,"Bayes, 3 original features",0.8584
+4,583,"Bayes, 8 features",0.9521
+4,583,"Logistic regression, 8 features",0.9635
+4,583,"Gradient boosting, 8 features",0.9612
+4,583,PCA + SVM on pixels,0.9361
+4,583,Small CNN,0.9977
